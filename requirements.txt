@@ -1,1 +1,4 @@
 pip install openpyxl reportlab
+pip install pillow
+linux:
+sudo apt install python3-tk
